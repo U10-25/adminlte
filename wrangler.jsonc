@@ -1,0 +1,8 @@
+{
+  "name": "adminlte",              // Cloudflare上のプロジェクト名に合わせる
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"    // 存在しないURLで404.htmlを返す（dist内に404.htmlがある場合）
+  }
+}
