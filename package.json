@@ -159,7 +159,7 @@
     "rimraf": "^6.1.4",
     "rollup": "^4.70.0",
     "rtlcss": "^4.4.0",
-    "sass": "^1.108.2",
+    "sass": "^2.3.0",
     "shx": "^0.4.0",
     "stylelint": "^18.1.0",
     "stylelint-config-recess-order": "^7.10.2",
